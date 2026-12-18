@@ -143,7 +143,7 @@ I offer tailored expertise in multiple technical domains. View my specialized re
   
 Available for freelance projects, consulting, and technical advisory roles. Let's build something extraordinary!
 
-[![Email](https://img.shields.io/badge/-iklobato@proton.me-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:iklobato@proton.me)
+[![Email](https://img.shields.io/badge/-iklobato@proton.me-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:me@iklobato.com)
 [![LinkedIn](https://img.shields.io/badge/-Henrique_Lobato-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iklobato-sr-python/)
 [![Telegram](https://img.shields.io/badge/-@iklobato-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/iklobato)
 [![Schedule a Call](https://img.shields.io/badge/-Schedule_a_Call-4285F4?style=flat-square&logo=google-calendar&logoColor=white)](https://calendly.com/hlobato/lets-talk)
